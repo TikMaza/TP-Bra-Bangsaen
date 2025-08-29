@@ -731,5 +731,3 @@ document.addEventListener("DOMContentLoaded", renderCart);
   </script>
 </body>
 </html>
-
-

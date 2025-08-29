@@ -143,7 +143,7 @@ header, footer {
   box-shadow: 0 2px 6px #e3e3e3;
   transition: border .2s;
 }
-.thumb:hover {
+.thumb.active {
   border-color: #d1005d;
 }
 @media (max-width: 900px) {
@@ -184,8 +184,7 @@ header, footer {
 
   <main>
     <section id="products-section">
-      <!-- สินค้าจะแสดงจาก JS -->
-    </section>
+      </section>
 
     <section id="cart-section">
       <h2>ตะกร้าสินค้า 🛒</h2>
@@ -230,13 +229,13 @@ const PRODUCT_GROUPS = [
         sizes: ["A", "B", "C", "D"],
         desc: "บราไร้ขอบ ทรงกลม ใส่สบาย ไม่บีบรัด เหมาะสำหรับทุกชุด",
         images: [
-          "https://live.staticflickr.com/65535/53590912413_47424d70d5_m.jpg",
-          "https://live.staticflickr.com/65535/53590972626_6dbb4b4dd0_m.jpg",
-          "https://live.staticflickr.com/65535/53591339165_8a1aefe3ba_m.jpg",
-          "https://live.staticflickr.com/65535/53591109518_4b43b7a1a7_m.jpg",
-          "https://live.staticflickr.com/65535/53591339425_2fbc1cfc09_m.jpg",
-          "https://live.staticflickr.com/65535/53591339270_7b3d7ea290_m.jpg",
-          "https://live.staticflickr.com/65535/53591109728_7b9e3f6dba_m.jpg"
+        "https://live.staticflickr.com/65535/53590912413_47424d70d5_m.jpg",
+        "https://live.staticflickr.com/65535/53590972626_6dbb4b4dd0_m.jpg",
+        "https://live.staticflickr.com/65535/53591339165_8a1aefe3ba_m.jpg",
+        "https://live.staticflickr.com/65535/53591109518_4b43b7a1a7_m.jpg",
+        "https://live.staticflickr.com/65535/53591339425_2fbc1cfc09_m.jpg",
+        "https://live.staticflickr.com/65535/53591339270_7b3d7ea290_m.jpg",
+        "https://live.staticflickr.com/65535/53591109728_7b9e3f6dba_m.jpg"
         ]
       },
       {
@@ -247,12 +246,12 @@ const PRODUCT_GROUPS = [
         sizes: ["A", "B", "C", "D"],
         desc: "บราดูมดูม ฟองน้ำเสริม 3 ซม. ดันอกให้ดูมขึ้น ใส่แล้วมั่นใจ สวยโดดเด่นทุกสไตล์",
         images: [
-          "https://live.staticflickr.com/65535/53590911943_7f8c9f6d5d_m.jpg",
-          "https://live.staticflickr.com/65535/53590972126_55533e656f_m.jpg",
-          "https://live.staticflickr.com/65535/53591338965_17838d4e2d_m.jpg",
-          "https://live.staticflickr.com/65535/53590911998_6e2b2c6f5f_m.jpg",
-          "https://live.staticflickr.com/65535/53591339905_7c4e5c5a8d_m.jpg",
-          "https://live.staticflickr.com/65535/53591339940_e399a71a26_m.jpg"
+           "https://live.staticflickr.com/65535/53590911943_7f8c9f6d5d_m.jpg",
+        "https://live.staticflickr.com/65535/53590972126_55533e656f_m.jpg",
+        "https://live.staticflickr.com/65535/53591338965_17838d4e2d_m.jpg",
+        "https://live.staticflickr.com/65535/53590911998_6e2b2c6f5f_m.jpg",
+        "https://live.staticflickr.com/65535/53591339905_7c4e5c5a8d_m.jpg",
+        "https://live.staticflickr.com/65535/53591339940_e399a71a26_m.jpg"
         ]
       },
       {
@@ -263,7 +262,7 @@ const PRODUCT_GROUPS = [
         sizes: ["A", "B", "C", "D"],
         desc: "บราเจ้าสาวหรูหราด้วยลูกไม้พร้อมสายใส แถมฟรี 1 เส้น ใส่แล้วดูสวยหวานและมีเสน่ห์",
         images: [
-          "https://live.staticflickr.com/65535/53590911778_8f6b6e9c4a_m.jpg",
+         "https://live.staticflickr.com/65535/53590911778_8f6b6e9c4a_m.jpg",
           "https://live.staticflickr.com/65535/53591109873_1e3e5d9a7a_m.jpg",
           "https://live.staticflickr.com/65535/53591339715_8c60a7e2d9_m.jpg",
           "https://live.staticflickr.com/65535/53591109913_026fcdaffa_m.jpg",
@@ -340,7 +339,7 @@ const PRODUCT_GROUPS = [
         sizes: [],
         desc: "ซิลิโคนปิดจุกแบบมีกาว เนียนแนบ กระชับ ติดทนนาน กันโป๊มั่นใจ! เหมาะกับทุกชุด เปิดไหล่ แฟชั่นเกาะอก หรือชุดราตรี",
         images: [
-          "https://live.staticflickr.com/65535/53591339685_4f3dbe1a4f_m.jpg",
+         "https://live.staticflickr.com/65535/53591339685_4f3dbe1a4f_m.jpg",
           "https://live.staticflickr.com/65535/53590972786_7b3e1e1a4f_m.jpg",
           "https://live.staticflickr.com/65535/53591339575_3b3dbe1a4f_m.jpg",
           "https://live.staticflickr.com/65535/53591339660_2f3dbe1a4f_m.jpg",
@@ -358,7 +357,7 @@ const PRODUCT_GROUPS = [
         sizes: [],
         desc: "ซิลิโคนปิดจุกแบบไร้กาว ใส่สบาย ไม่ระคายเคือง เหมาะกับสาวผิวแพ้ง่าย ไม่หลุดระหว่างวัน ใช้ซ้ำได้",
         images: [
-          "https://live.staticflickr.com/65535/53590973026_7720c686s1_m.jpg",
+        "https://live.staticflickr.com/65535/53590973026_7720c686s1_m.jpg",
           "https://live.staticflickr.com/65535/53591110003_8f6b6e9c4a_m.jpg",
           "https://live.staticflickr.com/65535/53591110053_1e3e5d9a7a_m.jpg",
           "https://live.staticflickr.com/65535/53591339660_2f3dbe1a4f_m.jpg",
@@ -368,14 +367,14 @@ const PRODUCT_GROUPS = [
         ]
       },
       {
-        id: "cover3_AB",
-        name: "ซิลิโคนปิดจุกดันทรง (A/B)",
+        id: "cover3",
+        name: "ซิลิโคนปิดจุกดันทรง",
         price: 49,
         colors: ["เนื้อ"],
-        sizes: ["A/B"],
-        desc: "ขนาด A/B ราคา 49 บาท",
+        sizes: ["A/B", "C/D"],
+        desc: "ซิลิโคนปิดจุกดันทรง เสริมทรงสวย ดูเป็นธรรมชาติ เนียนแนบผิว ใส่สบาย ไม่โป๊ เหมาะกับทุกชุด ทั้งชุดออกงานและชุดประจำวัน มี 2 ขนาด (A/B 49 บาท, C/D 69 บาท)",
         images: [
-          "https://live.staticflickr.com/65535/53590972876_2a6b0e7e8b_m.jpg",
+        "https://live.staticflickr.com/65535/53590972876_2a6b0e7e8b_m.jpg",
           "https://live.staticflickr.com/65535/53591109953_4e5b6bda62_m.jpg",
           "https://live.staticflickr.com/65535/53590972921_7c8e3d9f3a_m.jpg",
           "https://live.staticflickr.com/65535/53590972891_2f3dbe1a4f_m.jpg",
@@ -385,14 +384,13 @@ const PRODUCT_GROUPS = [
         ]
       },
       {
-        id: "cover3_CD",
-        name: "ซิลิโคนปิดจุกดันทรง (C/D)",
+        id: "item2",
+        name: "ปิดจุกดันทรง 10 ซม. (C/D)",
         price: 69,
-        colors: ["เนื้อ"],
-        sizes: ["C/D"],
-        desc: "ขนาด C/D ราคา 69 บาท",
+        sizes: ["C", "D"],
+        desc: "ปิดจุกดันทรง 10 ซม. สำหรับคัพ C/D เนียนแนบผิว ไม่โป๊!",
         images: [
-          "https://live.staticflickr.com/65535/53590972876_2a6b0e7e8b_m.jpg",
+            "https://live.staticflickr.com/65535/53590972876_2a6b0e7e8b_m.jpg",
           "https://live.staticflickr.com/65535/53591109953_4e5b6bda62_m.jpg",
           "https://live.staticflickr.com/65535/53590972921_7c8e3d9f3a_m.jpg",
           "https://live.staticflickr.com/65535/53590972891_2f3dbe1a4f_m.jpg",
@@ -402,11 +400,18 @@ const PRODUCT_GROUPS = [
         ]
       },
       {
-        id: "item5",
+           id: "item3",
+        name: "ปิดกาวซิลิโคน",
+        price: 59,
+        desc: "ปิดจุกแบบกาวซิลิโคน ยึดติดมั่นใจ ไม่เลื่อนหลุด",
+        images: [
+          "https://live.staticflickr.com/65535/53591339575_3b3dbe1a4f_m.jpg"
+        ]
+      },
+      {
+             id: "item5",
         name: "สติ๊กเกอร์ใสกันโป๊ (36 ชิ้น)",
         price: 69,
-        colors: [],
-        sizes: [],
         desc: "สติ๊กเกอร์ใส 1 กล่องมี 36 ชิ้น กันโป๊ได้มั่นใจ เหมาะกับชุดบาง",
         images: [
           "https://live.staticflickr.com/65535/53591340380_1f3e8d1a3f_m.jpg",
@@ -415,14 +420,12 @@ const PRODUCT_GROUPS = [
           "https://live.staticflickr.com/65535/53590973176_3b1e8e2d7f_m.jpg",
           "https://live.staticflickr.com/65535/53590973191_7a1e8e2d7f_m.jpg",
           "https://live.staticflickr.com/65535/53591340430_5a1e8e2d7f_m.jpg"
-        ]
+             ]
       },
       {
         id: "item7",
         name: "สติ๊กเกอร์ยกกระชับหน้าอก + ปิดจุกกระดาษ",
         price: 69,
-        colors: [],
-        sizes: [],
         desc: "สติ๊กเกอร์ยกกระชับหน้าอก + ปิดจุกกระดาษ สำหรับสาวๆ ที่ต้องการความมั่นใจ",
         images: [
           "https://live.staticflickr.com/65535/53591340480_1e1e8e2d7f_m.jpg",
@@ -443,7 +446,6 @@ const PRODUCT_GROUPS = [
         name: "เทปกาวแปะหน้าอก 5 ซม. * 5 เมตร",
         price: 89,
         colors: ["ดำ", "เนื้อ"],
-        sizes: [],
         desc: "เทปกาวแปะหน้าอก ขนาด 5 ซม. * 5 เมตร ยกกระชับหน้าอก เนียนแนบผิว",
         images: [
           "https://live.staticflickr.com/65535/53591110153_8a1e8e2d7f_m.jpg",
@@ -458,15 +460,13 @@ const PRODUCT_GROUPS = [
         id: "item9",
         name: "เทปกาวแปะหน้าอก แบบใส 5 ซม. * 1 เมตร",
         price: 99,
-        colors: [],
-        sizes: [],
         desc: "เทปกาวแปะหน้าอกแบบใส ขนาด 5 ซม. * 1 เมตร ไม่เห็นรอยกาว ใช้สำหรับชุดเปิดหลัง",
         images: [
           "https://live.staticflickr.com/65535/53590973221_2a1e8e2d7f_m.jpg",
           "https://live.staticflickr.com/65535/53591110183_8a1e8e2d7f_m.jpg",
           "https://live.staticflickr.com/65535/53591110198_1e1e8e2d7f_m.jpg",
           "https://live.staticflickr.com/65535/53590973236_3b1e8e2d7f_m.jpg",
-          "https://live.staticflickr.com/65535/53590973251_7a1e8e2d7f_m.jpg"
+          "https://live.staticflickr.com/65535/53590973251_7a3dbe1a4f_m.jpg"
         ]
       },
       {
@@ -474,7 +474,6 @@ const PRODUCT_GROUPS = [
         name: "แผ่นฟองน้ำเสริมหน้าอก กาวด้านเดียว (ธรรมดา/หัวใจ)",
         price: 59,
         colors: ["ดำ", "เนื้อ"],
-        sizes: [],
         desc: "แผ่นฟองน้ำเสริมหน้าอก กาวด้านเดียว มีแบบธรรมดา 59.- ทรงหัวใจ 69.- เสริมทรงสวย",
         images: [
           "https://live.staticflickr.com/65535/53590973261_1f3e8d1a3f_m.jpg",
@@ -497,7 +496,7 @@ const PRODUCT_GROUPS = [
         sizes: ["A/B", "C/D"],
         desc: "ฟองน้ำดันทรงกาว 2 ด้าน สำหรับคัพ A/B หรือ C/D เพิ่มความอึ๋ม มั่นใจ",
         images: [
-          "https://live.staticflickr.com/65535/53591340730_8f6b6e9c4a_m.jpg",
+           "https://live.staticflickr.com/65535/53591340730_8f6b6e9c4a_m.jpg",
           "https://live.staticflickr.com/65535/53591340755_1e3e5d9a7a_m.jpg",
           "https://live.staticflickr.com/65535/53591340780_2f3dbe1a4f_m.jpg",
           "https://live.staticflickr.com/65535/53590973301_7a3dbe1a4f_m.jpg",
@@ -510,7 +509,6 @@ const PRODUCT_GROUPS = [
         id: "item12",
         name: "แผ่นซิลิโคนปิดเป้า แบบใส S/L",
         price: 99,
-        colors: [],
         sizes: ["S", "L"],
         desc: "แผ่นซิลิโคนปิดเป้า แบบใส ไซส์ S และ L สาวๆ ใส่บิกินี่มั่นใจ",
         images: [
@@ -533,7 +531,6 @@ const PRODUCT_GROUPS = [
         name: "กางเกงซับในไร้ขอบ",
         price: 49,
         colors: ["เนื้อ", "ดำ", "ชมพู"],
-        sizes: [],
         desc: "กางเกงซับในไร้ขอบ เนื้อผ้านุ่ม ใส่สบาย ไม่อึดอัด เหมาะกับทุกชุด",
         images: [
           "https://live.staticflickr.com/65535/53591340855_8f6b6e9c4a_m.jpg",
@@ -550,7 +547,6 @@ const PRODUCT_GROUPS = [
         name: "สายเดี่ยว ทรงเกาะอก ไร้ขอบ",
         price: 59,
         colors: ["เนื้อ", "ดำ", "ชมพู", "เทา"],
-        sizes: [],
         desc: "สายเดี่ยวสวยเรียบหรู ใส่กับชุดได้ทุกสไตล์ ผ้านุ่ม ไม่ระคายเคือง",
         images: [
           "https://live.staticflickr.com/65535/53591110313_8a1e8e2d7f_m.jpg",
@@ -568,6 +564,18 @@ const PRODUCT_GROUPS = [
     ]
   }
 ];
+
+function findProduct(id) {
+  for (const group of PRODUCT_GROUPS) {
+    for (const prod of group.products) {
+      if (prod.id === id) {
+        return prod;
+      }
+    }
+  }
+  return null;
+}
+
 function renderProducts() {
   const section = document.getElementById('products-section');
   section.innerHTML = "";
@@ -583,7 +591,7 @@ function renderProducts() {
             <span id="imgIndex-${prod.id}">1/${prod.images.length}</span>
             <button onclick="nextImg('${prod.id}')">▶️</button>
           </div>
-          <div class="thumbnails">
+          <div class="thumbnails" id="thumbs-${prod.id}">
             ${prod.images.map((img, i) => `<img src="${img}" class="thumb" onclick="showImg('${prod.id}',${i})">`).join('')}
           </div>
         </div>
@@ -618,17 +626,36 @@ function renderProducts() {
 window.renderProducts = renderProducts;
 
 function showImg(id, i) {
-  galleryState[id].idx = i;
-  document.getElementById('main-' + id).src = galleryState[id].images[i];
-  document.getElementById('imgIndex-' + id).textContent = (i+1) + '/' + galleryState[id].images.length;
+  const prod = findProduct(id);
+  if (!prod) return;
+  const mainImg = document.getElementById('main-' + id);
+  const imgIndexSpan = document.getElementById('imgIndex-' + id);
+  const thumbs = document.querySelectorAll(`#thumbs-${id} .thumb`);
+
+  if (mainImg) {
+    mainImg.src = prod.images[i];
+  }
+  if (imgIndexSpan) {
+    imgIndexSpan.textContent = (i + 1) + '/' + prod.images.length;
+  }
+  if (thumbs.length) {
+    thumbs.forEach(thumb => thumb.classList.remove('active'));
+    thumbs[i].classList.add('active');
+  }
+  window.galleryState[id].idx = i;
 }
+
 function prevImg(id) {
-  let st = galleryState[id];
-  st.idx = (st.idx + st.images.length - 1) % st.images.length;
+  const prod = findProduct(id);
+  if (!prod) return;
+  let st = window.galleryState[id];
+  st.idx = (st.idx - 1 + st.images.length) % st.images.length;
   showImg(id, st.idx);
 }
 function nextImg(id) {
-  let st = galleryState[id];
+  const prod = findProduct(id);
+  if (!prod) return;
+  let st = window.galleryState[id];
   st.idx = (st.idx + 1) % st.images.length;
   showImg(id, st.idx);
 }
@@ -637,8 +664,7 @@ document.addEventListener("DOMContentLoaded", renderProducts);
 
 let cart = [];
 function addToCart(productId) {
-  const group = PRODUCT_GROUPS.find(g => g.products.some(p => p.id === productId));
-  const prod = group.products.find(p => p.id === productId);
+  const prod = findProduct(productId);
   if (!prod) return;
   const color = prod.colors && prod.colors.length ? document.getElementById("color-"+productId).value : "";
   const size = prod.sizes && prod.sizes.length ? document.getElementById("size-"+productId).value : "";
@@ -659,13 +685,13 @@ function renderCart() {
   cartList.innerHTML = "";
   let total = 0;
   cart.forEach((item, idx) => {
-    const group = PRODUCT_GROUPS.find(g => g.products.some(p => p.id === item.productId));
-    const prod = group.products.find(p => p.id === item.productId);
+    const prod = findProduct(item.productId);
     if (!prod) return;
     total += prod.price * item.qty;
+    const prodImg = prod.images[0];
     cartList.innerHTML += `
       <div class="cart-item">
-        <img src="${prod.images[galleryState[item.productId] ? galleryState[item.productId].idx : 0]}" alt="${prod.name}" width="50">
+        <img src="${prodImg}" alt="${prod.name}" width="50">
         <span>${prod.name}${item.color ? " ("+item.color+")" : ""}${item.size ? " / "+item.size : ""} x ${item.qty}</span>
         <span>${prod.price * item.qty} บาท</span>
         <button onclick="changeQty(${idx}, -1)">-</button>
@@ -710,14 +736,12 @@ document.getElementById("customer-form").onsubmit = function(e) {
   msg += `ชื่อ: ${customer.name}\nที่อยู่: ${customer.address}\nเบอร์: ${customer.phone}\nรหัสไปรษณีย์: ${customer.zipcode}\n\n`;
   msg += `รายการสินค้า:\n`;
   cart.forEach(item => {
-    const group = PRODUCT_GROUPS.find(g => g.products.some(p => p.id === item.productId));
-    const prod = group.products.find(p => p.id === item.productId);
+    const prod = findProduct(item.productId);
     if (prod)
       msg += `${prod.name}${item.color ? " ("+item.color+")" : ""}${item.size ? " / "+item.size : ""} x ${item.qty} = ${prod.price * item.qty} บาท\n`;
   });
   let total = cart.reduce((sum, item) => {
-    const group = PRODUCT_GROUPS.find(g => g.products.some(p => p.id === item.productId));
-    const prod = group.products.find(p => p.id === item.productId);
+    const prod = findProduct(item.productId);
     return sum + (prod ? prod.price * item.qty : 0);
   }, 0);
   let shipping = total >= 100 ? 0 : 15;
